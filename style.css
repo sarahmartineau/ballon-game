@@ -1,0 +1,24 @@
+body {
+  background: #1a1a2e;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#jeu {
+  position: relative;
+  width: 800px;
+  height: 500px;
+  background: #16213e;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ballon {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+}
